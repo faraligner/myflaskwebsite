@@ -11,4 +11,8 @@ def index():
 def titi():
     return "j'aime le code"
 
+@app.route('/toto')
+def toto():
+    return "new page"
+
 app.run(debug=True)
